@@ -51,7 +51,7 @@ The working group will hold an in-person meeting at each biennial CSA conference
  1. The Member 365 platform, accessible to all CSA members; and 
  2. Basecamp, accessible to all CSA working group members by invitation. 
 
-The CSA website will serve as the public face of the Data and Metadata WG.
+The [CSA website](https://www.citizenscience.org/) will serve as the public face of the [Data and Metadata WG](https://www.citizenscience.org/association/about/working-groups/data-and-metadata-working-group/).
 
 ## Working Group Members
 
@@ -64,6 +64,11 @@ Name Affiliation
 Name Affiliation
 -	Justin Schell, Director, Shapiro Design Lab, University of Michigan Library.
 -	Greg Newman, CSA Board of Directors, Colorado State University, CitSci.org
+
+### PPSR-Core Task Group Members (**This list needs updating**)
+-	Anne Bowser, CSA Board of Directors, The Wilson Center
+-	Greg Newman, CSA Board of Directors, Colorado State University, CitSci.org
+-	Justin Schell, Director, Shapiro Design Lab, University of Michigan Library.
 
 ### Citizen Science Association Liaisons
   1. The European Citizen Science Association (ECSA). CSA and ECSA have an active Memorandum of Understanding (MoU) to work together on web-based services and resources including project databases, initiatives, and guidelines. In addition, ECSA supports a Projects, Data, Tools, and Technology Working Group. ECSA liaisons:
