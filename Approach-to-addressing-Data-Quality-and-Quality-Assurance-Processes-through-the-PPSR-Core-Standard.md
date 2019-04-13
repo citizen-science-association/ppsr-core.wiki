@@ -7,11 +7,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
 <table>
    <tr>
       <td>Accuracy</td>
-      <td>How closely a data value for a property represents the real/true value of the property being measured</td>
-   </tr>
-   <tr>
-      <td></td>
-      <td>Citizen science data may not any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data.</td>
+      <td>How closely a data value for a property represents the real/true value of the property being measured. Citizen science data may not any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data.</td>
    </tr>
    <tr>
       <td>Precision</td>
@@ -33,7 +29,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
       <td>Timeliness</td>
       <td>Whether records are temporally relevant to the intended use (eg. Previously present, now absent).</td>
    </tr>	
-
+</table>
 
 #### Approaches Recommended in the PPSR Specification
 
