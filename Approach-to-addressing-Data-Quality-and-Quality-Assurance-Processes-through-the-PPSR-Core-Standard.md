@@ -16,17 +16,17 @@ In general, data users are interested in the following questions when considerin
     <li>Is a data management plan available for the data?</li>
 </ul>
 
-The PPSR-Core project is attempting to address many of the causal factors and underlying issues in respect to data and metadata associated trust in citizen science data. Whilst many of these issues are not unique to citizen science, the citizen science domain is frequently criticised for failing to meet expectations in these areas."
+The PPSR-Core project is attempting to address many of the causal factors and underlying issues in respect to data and metadata associated trust in citizen science data. Whilst many of these issues are not unique to citizen science, the citizen science domain is frequently criticised for failing to meet expectations in these areas.
 
 ## Data Quality and Fitness for Use - some general principles
 <ul>
     <li>All datasets have limitations.</li>
-    <li>Data quality is a relative concept that relates to “fitness for the intended purpose”.</li>
+    <li>Data quality is largely a relative concept that relates to “fitness for the intended purpose”.</li>
     <li>Fitness for use should be assessed from the integrity of the data rather than from personalities or reputations.</li>
     <li>Metadata that describes the processes and protocols by which the data was created and treated are critical pieces of information to assist data consumers in making informed choices about fitness for use.</li>
     <li>Accuracy & precision are important for data interpretation and analysis.</li>
     <li>The more accurate a record is, the higher it’s “quality” is, as it has more potential for re-use across a wider range of situations.</li>
-    <li>Data precision can be reduced for a particular use, but it cannot be enhanced.</li>
+    <li>Data precision can be reduced for a particular use, but it cannot be enhanced. Therefore the more precice one can be at the point of making a record, the more utility the record has.</li>
     <li>Lack of trust and provenance prejudice often lie at the heart of the criticisms being levelled at citizen science in respect to perceptions of poor quality data.</li>
 </ul>
 
