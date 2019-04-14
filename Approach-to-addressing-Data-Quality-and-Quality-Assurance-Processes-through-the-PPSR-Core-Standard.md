@@ -1,20 +1,18 @@
-The citizen science domain is often criticized for generating data which has limited scientific value.
+The citizen science domain is often criticized for generating data which has limited scientific value. In some cases such criticism may be fair, but in many cases the citizen science domain is unfairly attributed with producing "poor quality" data without considering factors such as "<strong>"fitness for use"</strong>.
 
 The PPSR-Core project is attempting to address many of the causal factors and underlying issues in respect to data and metadata associated trust in citizen science data. Whilst many of these issues are not unique to citizen science, they are frequently referenced, usually under the more general descriptor "poor data quality".
 
-#### Factors Affecting Trust in Citizen Science Data
-
-The citizen science domain is often criticized for generating data which has limited scientific value.
-
-The PPSR-Core project is attempting to address many of the causal factors and underlying issues in respect to data and metadata associated trust in citizen science data. Whilst many of these issues are not unique to citizen science, they are frequently referenced, usually under the more general descriptor "poor data quality".
-
+## Data Quality and Fitness for Use - some general concepts and realities
+<ul>
+    <li></li>
+</ul>
 ## Factors Affecting Trust in Citizen Science Data
 
 <table>
     <tr>
         <td valign="top"><strong>Accuracy</strong></td>
         <td><strong>How closely a data value for a property represents the real/true value of the property being measured.</strong>
-            <p><u>Problem:</u><i>Citizen science data may not contain any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data. This makes it difficult for data users to interpret whether the data has been collected consistently or is an accuruate representation of what it is purported to be.</i></p>
+            <p><u>Problem:</u> <i>Citizen science data may not contain any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data. This makes it difficult for data users to interpret whether the data has been collected consistently or is an accuruate representation of what it is purported to be.</i></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
@@ -59,7 +57,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Precision</strong></td>
         <td><strong>The range of uncertainty in the measured resolution of a property value.</strong>
-            <p>Measures of the degree of precision in respect to the attribute types: spatial, temporal, taxonomic and/or other aspects of the data can be important when analysing the . 
+            <p>Measures of the degree of precision in respect to the attribute types: spatial, temporal, taxonomic and/or other aspects of the data can be important when analysing the .
             <p><u>Problem:</u> <i>Including precision measures in citizen science projects can seem like an unnecessary complication for public contributors and therefore they are often omitted.</i></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
@@ -74,6 +72,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Completeness</strong></td>
         <td><strong>Whether all of the required data is provided for all records in the dataset.</strong>
+            <p><u>Problem:</u> <i></i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
@@ -88,6 +87,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Consistency</strong></td>
         <td><strong>Whether methods have been applied in the same way for all records.</strong>
+            <p><u>Problem:</u> <i></i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
@@ -102,6 +102,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Validity</strong></td>
         <td><strong>Whether records are factually correct.</strong>
+            <p><u>Problem:</u> <i></i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
@@ -116,6 +117,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td style="valign:top;"><strong>Timeliness</strong></td>
         <td><strong>Whether records are temporally relevant to the intended use (eg. Previously present, now absent).</strong>
+            <p><u>Problem:</u> <i></i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
