@@ -23,15 +23,11 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <li>All datasets have limitations.</li>
     <li>Data quality is a relative concept that relates to “fitness for the intended purpose”.</li>
     <li>Fitness for use should be assessed from the integrity of the data rather than from personalities or reputations.</li>
-    <li>Metadata is critical for assessing fitness for use.</li>
+    <li>Metadata that describes the processes and protocols by which the data was created and treated are critical pieces of information to assist data consumers in making informed choices about fitness for use.</li>
     <li>Accuracy & precision are important for data interpretation and analysis.</li>
     <li>The more accurate a record is, the higher it’s “quality” is, as it has more potential for re-use across a wider range of situations.</li>
     <li>Data precision can be reduced for a particular use, but it cannot be enhanced.</li>
-    <li>Historically, metadata standards and good, consistent metadata documentation practices have been very poor in both professional and non-professional science circles.</li>
-    <li>Lack of trust and provenance prejudice really lie at the heart of the criticisms being levelled at citizen science in respect to perceptions of poor quality data.</li>
-    <li>Metadata that describes the processes and protocols by which the data was created and treated are critical pieces of information to assist data consumers in making informed choices about fitness for use.</li>
-    <li>Standards to consistently describe the provenance, treatment, DQ & QA curation, as well as data management, access, use and constraints of datasets.</li>
-    <li>Within the data itself, indications of accuracy and precision are important.</li>
+    <li>Lack of trust and provenance prejudice often lie at the heart of the criticisms being levelled at citizen science in respect to perceptions of poor quality data.</li>
 </ul>
 
 ## Factors Affecting Trust in Citizen Science Data
@@ -62,7 +58,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                     <li>Data visibility constraint configuration/management</li>
                     <li>Data verification/moderation/curation features</li>
                 </ul>
-                <li></li>
+                <li>Accuracy and precision measures should be included within the data and metadata itself.</li>
                 <li></li>
             </ul>
             </p></td>
@@ -170,13 +166,6 @@ Consistency of method application
 Standardised formats
 Comprehensive & complete
 
-Meta-attributes describing the data
-Accuracy/precision tags
-Attribute level standards
-Database managed rules, validations, algorithms, data types, etc.
-Configuration constraints to manage available range/scope.
-Data curation mechanisms
+<li>Standards to consistently describe the provenance, treatment, DQ & QA curation, as well as data management, access, use and constraints of datasets.</li>
 
-
-And much more …
 
