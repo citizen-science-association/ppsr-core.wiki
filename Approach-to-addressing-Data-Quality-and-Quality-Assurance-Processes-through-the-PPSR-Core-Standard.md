@@ -4,19 +4,19 @@ In general, data users are interested in the following questions when considerin
 <ul>
     <li>Where has the data come from?</li>
     <li>Who collected it?</li>
-    <li>Is the accuracy and precision of the data adequate for the intended use?</li>
-    <li>Were the collection, treatment methods and equipment suitable for the intended use?
+    <li>Is the accuracy and precision of the data adequate for my intended use?</li>
+    <li>Were the collection, treatment methods and equipment suitable for my intended use?</li>
+    <li>Is the data comprehensive & complete?</li>
     <li>Were the collection and treatment methods applied consistency for the whole dataset?</li>
     <li>What quality assurance, curation, validation & management processes have been applied to the data?</li>
     <li>What are the known and implied biases in the data?</li>
     <li>What conditions apply to using the data?</li>
     <li>How should the dataset be cited or referenced?</li>
     <li>How can the data be accessed and in what format(s) is it available?</li>
-    <li>Is the data comprehensive & complete?</li>
     <li>Is a data management plan available for the data?</li>
 </ul>
 
-The PPSR-Core project is attempting to address many of the causal factors and underlying issues in respect to data and metadata associated trust in citizen science data. Whilst many of these issues are not unique to citizen science, they are frequently referenced, usually under the more general descriptor "poor data quality".
+The PPSR-Core project is attempting to address many of the causal factors and underlying issues in respect to data and metadata associated trust in citizen science data. Whilst many of these issues are not unique to citizen science, the citizen science domain is frequently criticised for failing to meet expectations in these areas."
 
 ## Data Quality and Fitness for Use - some general principles
 <ul>
@@ -37,7 +37,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
         <td valign="top"><strong>Accuracy</strong></td>
         <td><strong>How closely a data value for a property represents the real/true value of the property being measured.</strong>
             <p></p>
-            <p><u>Problem:</u> <i>Citizen science data may not contain any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data. This makes it difficult for data users to interpret whether the data has been collected consistently or is an accuruate representation of what it is purported to be.</i></p>
+            <p><u>Problem:</u> <i>Data may not contain any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data. This makes it difficult for data users to interpret whether the data has been collected consistently or is an accuruate representation of what it is purported to be.</i></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
@@ -46,9 +46,17 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                     <li>Pre-population of fields where possible and appropriate</li>
                     <li>Locking of pre-populated values where only one value is possible (eg. Single species surveys)</li>
                     <li>Pre-population of date, time and co-ordinate fields derived from image metadata</li>
-                    <li>Data type controls for consistent field behaviour</li>
-                    <li>Mandatory and optional field controls</li>
-                    <li>Validation and value constraints on fields</li>
+                    <li>Data type controls for consistent field behaviour such as:</li>
+                    <ul>
+                        <li>Date and time pickers</li>
+                        <li>Categorical single and multi-select lists, preferably based on controlled and/or standardized vocabularies.</li>
+                        <li>Maximum and/or minimum acceptable range validation when appropriate</li>
+                        <li>Decimal and integer numeric options used appropriately</li>
+                        <li>Mandatory and optional field controls</li>
+                        <li>Validation and value constraints on fields</li>
+                        <li>Cross-attribute validation and/or options filtering when appropriate</li>
+                        <li>etc.</li>
+                    </ul>
                     <li>Auto-population of calculated values with auto-calc algorithm support</li>
                     <li>Making fields that should not be edited, non-editable</li>
                     <li>Mapping behaviours to minimise spatial errors</li>
@@ -58,8 +66,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                     <li>Data visibility constraint configuration/management</li>
                     <li>Data verification/moderation/curation features</li>
                 </ul>
-                <li>Accuracy and precision measures should be included within the data and metadata itself.</li>
-                <li></li>
+                <li>Accuracy measures should be included within the data and metadata itself.</li>
             </ul>
             </p></td>
     </tr>
@@ -74,19 +81,19 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                 <li>Precision measures should be included within the data for all key attributes within the observational data to indicate the range of uncertainty in each observational measurement</li>
                 <li>Include the units of measure within the database name as well as in the field display label or suffix</li>
                 <li>Dataset metadata should indicate the maximum and minimum range values for precision of each attribute type in the dataset. This should ideally be dynamically derived from the observational data itself and stored as metadata properties that can be conveyed to other data repositories.</li>
-                <li></li>
+                <li>Precision measures should be included within the observational data itself.</li>
             </ul>
             </p></td>
     </tr>
     <tr>
         <td valign="top"><strong>Completeness</strong></td>
         <td><strong>Whether all of the required data is provided for all records in the dataset.</strong>
-            <p><u>Problem:</u> <i></i>
+            <p><u>Problem:</u> <i>It is very common for datasets to contain incomplete records, particularly for attributes which are not mandatory.</i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
-                <li></li>
+                <li>Database and system design should ensure that all key data attributes are set as mandatory, in particular event attributes such as location and date, as well as any attributes on which calculated values are dependent.</li>
                 <li></li>
                 <li></li>
                 <li></li>
@@ -156,15 +163,6 @@ Attribute level standards
 Database managed rules, validations, algorithms, data types, etc.
 Configuration constraints to manage applicable range/scope – spatial, temporal, taxonomic, non-taxonomic.
 Data curation & validation mechanisms
-
-Accuracy & precision
-Taxonomic
-Spatial
-Temporal
-Non-taxonomic attributes
-Consistency of method application
-Standardised formats
-Comprehensive & complete
 
 <li>Standards to consistently describe the provenance, treatment, DQ & QA curation, as well as data management, access, use and constraints of datasets.</li>
 
