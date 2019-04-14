@@ -37,7 +37,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
         <td valign="top"><strong>Accuracy</strong></td>
         <td><strong>How closely a data value for a property represents the real/true value of the property being measured.</strong>
             <p></p>
-            <p><u>Problem:</u> <i>Data may not contain any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data. This makes it difficult for data users to interpret whether the data has been collected consistently or is an accuruate representation of what it is purported to be.</i></p>
+            <p><u>Problem:</u> <i>Data may not contain any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data. This makes it difficult for data users to interpret whether the data is an accuruate representation of what it is purported to be.</i></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
@@ -57,6 +57,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                         <li>Cross-attribute validation and/or options filtering when appropriate</li>
                         <li>etc.</li>
                     </ul>
+                    <li>For species-based attributes, limiting choices to locally applicable species, linking to identification support tools, etc.</li>
                     <li>Auto-population of calculated values with auto-calc algorithm support</li>
                     <li>Making fields that should not be edited, non-editable</li>
                     <li>Mapping behaviours to minimise spatial errors</li>
@@ -73,15 +74,15 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Precision</strong></td>
         <td><strong>The range of uncertainty in the measured resolution of a property value.</strong>
-            <p>Measures of the degree of precision in respect to the attribute types: spatial, temporal, taxonomic and/or other aspects of the data can be important when analysing the .
+            <p>Measures of the degree of precision in respect to the attribute types: spatial, temporal, taxonomic and/or other aspects of the data can be important when analysing the data.
             <p><u>Problem:</u> <i>Including precision measures in citizen science projects can seem like an unnecessary complication for public contributors and therefore they are often omitted.</i></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
                 <li>Precision measures should be included within the data for all key attributes within the observational data to indicate the range of uncertainty in each observational measurement</li>
                 <li>Include the units of measure within the database name as well as in the field display label or suffix</li>
-                <li>Dataset metadata should indicate the maximum and minimum range values for precision of each attribute type in the dataset. This should ideally be dynamically derived from the observational data itself and stored as metadata properties that can be conveyed to other data repositories.</li>
-                <li>Precision measures should be included within the observational data itself.</li>
+                <li>Dataset metadata should indicate the maximum and minimum range values for precision of each attribute type in the dataset. This should ideally be dynamically derived from the observational data itself and stored as metadata properties that can be conveyed to other data repositories when sharing metadata.</li>
+                <li>Precision measures should be included within the observational data at individual record level itself.</li>
             </ul>
             </p></td>
     </tr>
@@ -93,17 +94,16 @@ The PPSR-Core project is attempting to address many of the causal factors and un
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
-                <li>Database and system design should ensure that all key data attributes are set as mandatory, in particular event attributes such as location and date, as well as any attributes on which calculated values are dependent.</li>
-                <li></li>
-                <li></li>
-                <li></li>
+                <li>Database and system design should ensure that all key data attributes are set as mandatory, in particular event attributes such as location and date, as well as any attributes on which calculated values, downstream processes, etc. are dependent.</li>
+                <li>If appropriate, use pre-population and multi-layered and cross validation approaches to improve completeness and minimise expectations on users.</li>
             </ul>
             </p></td>
     </tr>
     <tr>
         <td valign="top"><strong>Consistency</strong></td>
         <td><strong>Whether methods have been applied in the same way for all records.</strong>
-            <p><u>Problem:</u> <i></i>
+            <p><u>Problem:</u> <p>Consistent application of sampling protocols in data collection requires knowledge of applicable methodologies and consistency and discipline in their use. As more individuals participate in a sampling activity, the risk of getting variability in the application of sampling protocols increases significantly, especially when participating individuals have limited or no training in the protocols.
+            </p><p>When sampling protocols involve instruments or sensors, regular callibration is important to ensure temporal comparability of data at a location and spatial comparability across locations using different equipment.</p></i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
@@ -156,8 +156,6 @@ Accessible
 Simple
 Methods (measuring & processing)
 QA/QC/curation processes
-
-Meta-attributes describing the data
 Accuracy/precision tags
 Attribute level standards
 Database managed rules, validations, algorithms, data types, etc.
@@ -165,5 +163,3 @@ Configuration constraints to manage applicable range/scope – spatial, temporal
 Data curation & validation mechanisms
 
 <li>Standards to consistently describe the provenance, treatment, DQ & QA curation, as well as data management, access, use and constraints of datasets.</li>
-
-
