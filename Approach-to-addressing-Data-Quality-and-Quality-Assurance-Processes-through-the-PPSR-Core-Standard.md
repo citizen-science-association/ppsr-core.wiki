@@ -28,6 +28,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <li>The more accurate a record is, the higher it’s “quality” is, as it has more potential for re-use across a wider range of situations.</li>
     <li>Data precision can be reduced for a particular use, but it cannot be enhanced. Therefore the more precice one can be at the point of making a record, the more utility the record has.</li>
     <li>Lack of trust and provenance prejudice often lie at the heart of the criticisms being levelled at citizen science in respect to perceptions of poor quality data.</li>
+    <li>Software design is an important factor in improving DQ/QA processes and outcomes, but it is only part of the solution. Project and data owners also need to take responsibility for these and employ a range of off-system solutions.</li>
 </ul>
 
 ## Factors Affecting Trust in Citizen Science Data
@@ -36,7 +37,6 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Accuracy</strong></td>
         <td><strong>How closely a data value for a property represents the real/true value of the property being measured.</strong>
-            <p></p>
             <p><u>Problem:</u> <i>Data may not contain any metadata at the dataset level or meta-attribute information at the record level to describe accuracy for spatial, temporal, taxonomic and/or other aspects of the data. This makes it difficult for data users to interpret whether the data is an accuruate representation of what it is purported to be.</i></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
@@ -73,14 +73,14 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     </tr>
     <tr>
         <td valign="top"><strong>Precision</strong></td>
-        <td><strong>The range of uncertainty in the measured resolution of a property value.</strong>
+        <td><strong>The range of uncertainty in the measured resolution of a property.</strong>
             <p>Measures of the degree of precision in respect to the attribute types: spatial, temporal, taxonomic and/or other aspects of the data can be important when analysing the data.
             <p><u>Problem:</u> <i>Including precision measures in citizen science projects can seem like an unnecessary complication for public contributors and therefore they are often omitted.</i></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
-                <li>Precision measures should be included within the data for all key attributes within the observational data to indicate the range of uncertainty in each observational measurement</li>
-                <li>Units of measure should always be included within the database name as well as in the field display label or suffix</li>
+                <li>Precision measures should be included within the data for all key attributes within the observational data to indicate the range of uncertainty in each observational measurement.</li>
+                <li>Units of measure should always be included within the database name as well as in the field display label or suffix.</li>
                 <li>Dataset metadata should indicate the maximum and minimum range values for precision of each attribute type in the dataset. This should ideally be dynamically derived from the observational data itself and stored as metadata properties that can be conveyed to other data repositories when sharing metadata.</li>
                 <li>Precision measures should be included within the observational data at individual record level itself.</li>
             </ul>
@@ -89,8 +89,8 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Completeness</strong></td>
         <td><strong>Whether all of the required data is provided for all records in the dataset.</strong>
-            <p><u>Problem:</u> <i>It is very common for datasets to contain incomplete records, particularly for attributes which are not mandatory. This can particularly be an issue in many citizen science projects which try to keep the barrier to public entry as low as possible by trying to keep the required skills and effort required of public participants as low as possible.</i>
-            <p></p>
+            <p>It is very common for datasets to contain incomplete records, particularly for attributes which are not mandatory.</p>
+            <p><u>Problem:</u> <i>This can particularly be an issue in many citizen science projects which try to keep the barrier to public entry as low as possible by trying to keep the required skills and effort required of public participants as low as possible.</i>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
@@ -103,15 +103,16 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <tr>
         <td valign="top"><strong>Consistency</strong></td>
         <td><strong>Whether methods have been applied in the same way for all records.</strong>
-            <p><u>Problem:</u> <i>Consistent application of sampling protocols in data collection requires knowledge of applicable methodologies and consistency and discipline in their use. As more individuals participate in a sampling activity, the risk of getting variability in the application of sampling protocols increases significantly, especially when participating individuals have limited or no training in the protocols.</i>
+            <p>Consistent application of sampling protocols in data collection requires knowledge of applicable methodologies and consistency and discipline in their use.</p>
+            <p><u>Problem:</u> <i>As more individuals participate in a sampling activity, the risk of getting variability in the application of sampling protocols increases significantly, especially when participating individuals have limited or no training in the protocols.</i>
             <p><i>When sampling protocols involve instruments or sensors, regular callibration is important to ensure temporal comparability of data at a location and spatial comparability across locations using different equipment.</p></i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
                 <li>Dataset metadata should include statements on sampling protocol(s) used, .</li>
-                <li> of the dataset, as text and/or categorical vocabulary-based selection</li>
-                <li>including how issues of consistency have been addressed</li>
+                <li>Standardized controlled categorical vocabularies and ontologies should be used wherever possible instead of free-text based descriptors.</li>
+                <li>including how issues of consistency have been addressed.</li>
                 <li></li>
             </ul>
             </p></td>
@@ -124,7 +125,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
-                <li></li>
+                <li>Data validation, verification, moderation and curation processes and capabilities need to be built into the data collection and management pipeline, including system design support for such capabilities.</li>
                 <li></li>
                 <li></li>
                 <li></li>
@@ -132,17 +133,17 @@ The PPSR-Core project is attempting to address many of the causal factors and un
             </p></td>
     </tr>
     <tr>
-        <td style="valign:top;"><strong>Timeliness</strong></td>
+        <td valign="top"><strong>Timeliness</strong></td>
         <td><strong>Whether records are temporally relevant to the intended use (eg. Previously present, now absent).</strong>
-            <p><u>Problem:</u> <i>Observational data provides information about an observed situation at a specific time in which the subject is either present, absent or in a particular state at that time. Things change over time and therefore old observations may not be representative of the current state of the subject. As data accumulates and/or is aggregated over time, this temporal-state dimension needs to be given some profile in the dataset metadata so that it can be effectively accounted for and the data context correctly interpreted.</i>
+            <p>Observational data provides information about an observed situation at a specific time in which the subject is either present, absent or in a particular state at that time. This temporal dimension of observational data is very important for many reasons.</p>
+            <p><u>Problem:</u> <i>Things change over time and therefore old observations may not be representative of the current state of the subject when the data are interpreted. As data accumulates and/or is aggregated over time, this temporal-state dimension needs to be given some profile in the dataset metadata so that it can be effectively accounted for and the data context correctly interpreted.</i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
-                <li></li>
-                <li></li>
-                <li></li>
-                <li></li>
+                <li>Include start and end dates in the dataset metadata to indicate the earliest and latest record dates for observational records.</li>
+                <li>Include last update date in the dataset metadata as an empirical indicator of data currency and creation/curation activity.</li>
+                <li>Include a dataset status in the dataset metadata as a categorical indicator of data currency and creation/curation activity. This should use a standardized controlled vocabulary of terms.</li>
             </ul>
             </p></td>
     </tr>
