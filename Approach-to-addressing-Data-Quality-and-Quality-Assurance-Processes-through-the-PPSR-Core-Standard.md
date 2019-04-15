@@ -1,4 +1,4 @@
-The citizen science domain is often criticized for generating data which has limited scientific value. In some cases such criticism may be fair, but in many cases the citizen science domain is unfairly attributed with producing "poor quality" data without considering factors such as "<strong>fitness for use</strong>".
+The citizen science domain is often criticized for generating data which has limited scientific value. In some cases such criticism may be fair, but in many cases the citizen science domain is unfairly attributed with producing "poor quality" data without data consumers properly considering factors such as "<strong>fitness for use</strong>".
 
 In general, data users are interested in the following questions when considering trust in data for fitness for use:
 <ul>
@@ -25,7 +25,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
     <li>Fitness for use should be assessed from the integrity of the data rather than from personalities or reputations.</li>
     <li>Metadata that describes the processes and protocols by which the data was created and treated are critical pieces of information to assist data consumers in making informed choices about fitness for use.</li>
     <li>Accuracy & precision are important for data interpretation and analysis.</li>
-    <li>The more accurate a record is, the higher it’s “quality” is, as it has more potential for re-use across a wider range of situations.</li>
+    <li>The more accurate a record is, the higher it’s “quality”, as it has more potential for re-use across a wider range of situations.</li>
     <li>Data precision can be reduced for a particular use, but it cannot be enhanced. Therefore the more precice one can be at the point of making a record, the more utility the record has.</li>
     <li>Lack of trust and provenance prejudice often lie at the heart of the criticisms being levelled at citizen science in respect to perceptions of poor quality data.</li>
     <li>Software design is an important factor in improving DQ/QA processes and outcomes, but it is only part of the solution. Project and data owners also need to take responsibility for these and employ a range of off-system solutions.</li>
@@ -90,7 +90,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
         <td valign="top"><strong>Completeness</strong></td>
         <td><strong>Whether all of the required data is provided for all records in the dataset.</strong>
             <p>It is very common for datasets to contain incomplete records, particularly for attributes which are not mandatory.</p>
-            <p><u>Problem:</u> <i>This can particularly be an issue in many citizen science projects which try to keep the barrier to public entry as low as possible by trying to keep the required skills and effort required of public participants as low as possible.</i>
+            <p><u>Problem:</u> <i>This can particularly be an issue in citizen science projects which try to keep the barrier to public entry as low as possible by trying to keep the required skills and effort required of public participants as low as possible.</i>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
@@ -98,7 +98,9 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                 <li>If appropriate, use pre-population and multi-layered and cross validation approaches to improve completeness and minimise expectations on users.</li>
                 <li>Dataset metadata should include a statement on completeness of the dataset, as text and/or categorical vocabulary-based selection.</li>
             </ul>
-            </p></td>
+            </p>
+            <p>Data and software based solutions to this issue are limited and project owners should look mainly to off-system solutions. As a general rule, the more complex the required sampling protocol is, the more effort needs to be put into participant training and support in respect to data acquisition and to data verification, moderation and curation mechanisms, post-acquisition.</p>
+        </td>
     </tr>
     <tr>
         <td valign="top"><strong>Consistency</strong></td>
@@ -113,30 +115,34 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                 <li>Dataset metadata should include statements on sampling protocol(s) used, .</li>
                 <li>Standardized controlled categorical vocabularies and ontologies should be used wherever possible instead of free-text based descriptors.</li>
                 <li>including how issues of consistency have been addressed.</li>
-                <li></li>
             </ul>
-            </p></td>
+            </p>
+            <p>Data and software based solutions to this issue are limited and project owners should look mainly to off-system solutions. As a general rule, the more complex the required sampling protocol is, the more effort needs to be put into participant training and support in respect to data acquisition and to data verification, moderation and curation mechanisms, post-acquisition.</p>
+        </td>
     </tr>
     <tr>
         <td valign="top"><strong>Validity</strong></td>
         <td><strong>Whether records are factually correct.</strong>
-            <p><u>Problem:</u> <i></i>
+            <p>Data validity is an observational record level issue which is a function of the interpretation of the observed result by the observer of the thing being observed. For sensor-based observational records, data validity is more a function of the servicability and callibration of the sensor than of human interpretation of the thing being observed.</p>
+            <p><u>Problem:</u> <i>Human observers frequently make mistakes in their interpretations of what they observe and how they record their observations. Sensors and instruments may arguably be more robust and reliable than most human observers, but they can break-down or lose their callibrated accuracy. Systems can't know whether something is factually correct or not unless there is additional information and rules which can be used by systems to cross-reference and validate recorded observations.</i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
             <ul>
                 <li>Data validation, verification, moderation and curation processes and capabilities need to be built into the data collection and management pipeline, including system design support for such capabilities.</li>
-                <li></li>
+                <li>Include database level controls on different data types such as:</li>
                 <li></li>
                 <li></li>
             </ul>
-            </p></td>
+            </p>
+            <p>Data and software based solutions to this issue are limited. Project owners should therefore look mainly to off-system solutions. Depending on the subject matter and complexity, effort needs to be put into participant training and support in respect to data acquisition and to data verification, moderation and curation mechanisms, post-acquisition.</p>
+        </td>
     </tr>
     <tr>
         <td valign="top"><strong>Timeliness</strong></td>
         <td><strong>Whether records are temporally relevant to the intended use (eg. Previously present, now absent).</strong>
             <p>Observational data provides information about an observed situation at a specific time in which the subject is either present, absent or in a particular state at that time. This temporal dimension of observational data is very important for many reasons.</p>
-            <p><u>Problem:</u> <i>Things change over time and therefore old observations may not be representative of the current state of the subject when the data are interpreted. As data accumulates and/or is aggregated over time, this temporal-state dimension needs to be given some profile in the dataset metadata so that it can be effectively accounted for and the data context correctly interpreted.</i>
+            <p><u>Problem:</u> <i>Things change over time and therefore old observations may not be representative of the current state of the subject when the data are interpreted. As data accumulates and/or is aggregated over time, this temporal-state dimension needs to be given profile in the dataset metadata so that it can be effectively accounted for and the data context correctly interpreted.</i>
             <p></p>
             <p><strong>Recommended Best Practices</strong></p>
             <p>
