@@ -67,6 +67,7 @@ Name Affiliation
 -	Anne Bowser, CSA Board of Directors, The Wilson Center
 -	Greg Newman, CSA Board of Directors, Colorado State University, CitSci.org
 -	Justin Schell, Director, Shapiro Design Lab, University of Michigan Library.
+-	Peter Brenton, Atlas of Living Australia
 
 ### Citizen Science Association Liaisons
   1. The European Citizen Science Association (ECSA). CSA and ECSA have an active Memorandum of Understanding (MoU) to work together on web-based services and resources including project databases, initiatives, and guidelines. In addition, ECSA supports a Projects, Data, Tools, and Technology Working Group. ECSA liaisons:
