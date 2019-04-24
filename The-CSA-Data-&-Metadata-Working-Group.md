@@ -17,6 +17,7 @@ Major Objectives:
   1.	Develop a formal ontology to describe citizen science, including information on citizen science project metadata, to support research on citizen science, advance practice by demonstrating data quality, and allow different project databases to share information. 
   2.	Link the citizen science ontology to relevant standards describing citizen science data sets, to support discoverability and reuse of citizen generated data.
   3.	Link the citizen science ontology and identified metadata standards to a suite of tools, technologies, and platforms that facilitate data collection and analysis to create a global network for citizen science data collection, curation, and use.  
+
 Relationship to other working groups: The Data & Metadata Working Group will work closely with the Web/ Communications Working Group. To facilitate collaboration, three members of the web and communications working group—Greg Newman, Jennifer Shirk, and Darlene Cavalier—are proposed as members of the Data/Metadata Working Group. 
 
 Equally important are our collaborations with working groups in ECSA and ACSA to support the collaborative development of global data and metadata standards for citizen science.
