@@ -4,6 +4,8 @@
 
 ## What is the PPSR-Core?
 PPSR-Core is a set of global, transdisciplinary data and metadata standards describing contextualized details about PPSR projects (Project Data Model, or PDM), datasets (Dataset Data Model, or DDM), and data (Observation Data Model, or ODM). These standards are united, supported, and underlined by a common framework, the PPSR-Core common data model (CDM), which illustrates how information is structured within the citizen science domain (figure 1).
+![Figure 1. PPSR-Core model relationship diagram](http://www.ala.org.au/wp-content/uploads/2019/04/PPSR-Core-mdel-relationship-diagram.png)
+Figure 1. PPSR-Core model relationship diagram
 
 The PPSR-Core is not setting out to create a new data standard for the sake of creating a new standard. Instead it aims to unify a suite of existing data and metadata standards and ontologies into a standardized framework for application in the citizen science domain. In this respect it either uses the terms already applied in existing standards or provides attribute-level mappings between terms used in the PPSR-Core and equivalent terms used in other applicable standards (sometimes several). Where the PPSR context requires it or where there is no equivalent term available in other applicable standards, this standard will specify new attribute terms in the ppsr namespace.
 
