@@ -4,7 +4,6 @@ This page describes the ontological representation of the PPSR-Core.
 
 ## Included namespaces
 <div class="namespaceList">
-    <h1>Relevant Namespaces</h1>
     <p>Dublin Core ontology - <a href="http://purl.org/dc/terms/">@http://purl.org/dc/terms/</a></p>
     <p>Core Ontology of Scientific Investigation - <a href="http://purl.org/net/cosi#">@http://purl.org/net/cosi#</a></p>
     <p>PROV-DC - <a href="http://www.w3.org/ns/prov#">@http://www.w3.org/ns/prov#</a></p>
@@ -30,7 +29,7 @@ This page describes the ontological representation of the PPSR-Core.
 </div>
 
 ## Properties
-<table class="table table-sm table-bordered" width="100%">
+<table class="table table-sm table-bordered" style="width:100%;">
     <tbody>
     <tr class="table-secondary"><th colspan="2">type <span>Property</span></th></tr>
     <tr><td class="theme-label">Identifier</td><td><a href="http://purl.org/dc/terms/type">http://purl.org/dc/terms/type</a></td></tr>
