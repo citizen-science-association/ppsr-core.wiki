@@ -29,12 +29,12 @@ This page describes the ontological representation of the PPSR-Core.
 </div>
 
 ## Properties
-<table class="table table-sm table-bordered" style="width:100%;">
+<table class="table table-sm table-bordered" width="100%">
     <tbody>
-    <tr class="table-secondary"><th colspan="2">type <span>Property</span></th></tr>
+    <tr class="table-secondary"><th>Property</th><th>projectId</th></tr>
     <tr><td class="theme-label">Identifier</td><td><a href="http://purl.org/dc/terms/type">http://purl.org/dc/terms/type</a></td></tr>
-    <tr><td class="theme-label">Definition</td><td></td></tr>
-    <tr><td class="theme-label">Data type</td><td></td></tr>
+    <tr><td class="theme-label">Definition</td>Globally unique identifier(GUID)for the project. System generated.<td></td></tr>
+    <tr><td class="theme-label">Data type</td>text<td></td></tr>
     <tr><td class="theme-label">Obligation</td><td></td></tr>
     <tr><td class="theme-label">Multiplicity</td><td></td></tr>
     <tr><td class="theme-label">Vocabulary</td><td></td></tr>
