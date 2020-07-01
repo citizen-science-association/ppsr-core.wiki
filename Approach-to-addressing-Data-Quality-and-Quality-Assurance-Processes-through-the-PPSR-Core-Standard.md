@@ -153,3 +153,13 @@ The PPSR-Core project is attempting to address many of the causal factors and un
         </td>
     </tr>
 </table>
+<h2>References</h2>
+<p>The following references were used to inform the above content:</p>
+<p>A. Alabri and J. Hunter, "Enhancing the Quality and Trust of Citizen Science Data," 2010 IEEE Sixth International Conference on e-Science, Brisbane, QLD, 2010, pp. 81-88, doi: 10.1109/eScience.2010.33.</p>
+<p>Chapman, Arthur. (2005). Principles of Data Quality. version 1.0 Report for the Global Biodiversity Information Facility, Copenhagen.</p>
+<p>Eréndira Aceves‐Bueno  Adeyemi S. Adeleye  Marina Feraud  Yuxiong Huang  Mengya Tao  Yi Yang  Sarah E. Anderson, "The Accuracy of Citizen Science Data: A Quantitative Review". The Bulletin of the Ecological Society of America. First published:29 September 2017 https://doi.org/10.1002/bes2.1336</p>
+<p>J. Hunter, A. Alabri and C. van Ingen, "Assessing the quality and trustworthiness of citizen science data", Special Issue Paper, Wiley Online Library, First published:13 September 2012 https://doi.org/10.1002/cpe.2923</p>
+<p></p>
+
+
+
