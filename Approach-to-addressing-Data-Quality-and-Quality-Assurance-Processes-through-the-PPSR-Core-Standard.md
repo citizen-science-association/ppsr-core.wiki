@@ -60,7 +60,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
                     <li>For species-based attributes, limiting choices to locally applicable species, linking to identification support tools, etc.</li>
                     <li>Auto-population of calculated values with auto-calc algorithm support</li>
                     <li>Making fields that should not be edited, non-editable</li>
-                    <li>Mapping behaviours to minimise spatial errors</li>
+                    <li>Mapping behaviours to minimise spatial errors. (eg. spatial out of range warnings, northern/southern hemisphere constraints, longitude range constraints, etc.)</li>
                     <li>Field level help/tool tips</li>
                     <li>Accuracy and precision tagging support on key attributes (eg. Species, spatial)</li>
                     <li>Attribute mapping to industry standards at the database level</li>
