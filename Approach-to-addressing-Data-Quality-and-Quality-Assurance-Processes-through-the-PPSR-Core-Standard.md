@@ -22,7 +22,7 @@ The PPSR-Core project is attempting to address many of the causal factors and un
 <ul>
     <li>All datasets have limitations.</li>
     <li>Data quality is largely a relative concept that relates to “fitness for the intended purpose”.</li>
-    <li>Fitness for use should be assessed from the integrity of the data rather than from personalities or reputations.</li>
+    <li>Fitness for use should be assessed from the integrity of the data rather than from type of source, personalities or reputations.</li>
     <li>Metadata that describes the processes and protocols by which the data was created and treated are critical pieces of information to assist data consumers in making informed choices about fitness for use.</li>
     <li>Accuracy & precision are important for data interpretation and analysis.</li>
     <li>The more accurate a record is, the higher it’s “quality”, as it has more potential for re-use across a wider range of situations.</li>
