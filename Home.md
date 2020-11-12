@@ -1,4 +1,4 @@
-### The [PPSR Core About](https://citizen-science-association.github.io/ppsr-core/) has moved.
+### The [PPSR Core Home Page](https://citizen-science-association.github.io/ppsr-core/) has moved.
 
 [Please go here instead](https://citizen-science-association.github.io/ppsr-core/)
 
