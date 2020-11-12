@@ -1,2 +1,3 @@
-Welcome to the DMWG-PPSR-Core wiki!
-<meta http-equiv="refresh" content="0; URL=https://github.com/" />
+## The [PPSR Core Homepage](https://citizen-science-association.github.io/ppsr-core/) has moved.
+
+The Citizen Science Association [Data & Metadata working group](https://www.citizenscience.org/get-involved/working-groups/data-and-metadata-working-group/) is now using GitHub pages to maintain the Public Participation in Scientific Research Core **(PPSR Core)** standard. By doing so we hope to make it easier for users and [contributors](https://citizen-science-association.github.io/ppsr-core/docs/contribute). The homepage for the new website can be found at [here](https://citizen-science-association.github.io/ppsr-core/) and it's GIT repository is [here](https://github.com/citizen-science-association/ppsr-core/). 
